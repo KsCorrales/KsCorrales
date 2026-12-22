@@ -33,7 +33,7 @@ I use AI agents in client work and in my own projects, and they write much of my
 
 ### Featured work
 
-**Clair**: *U.S. fintech, through Curotec, since September 2026*<br>
+**Clair**: *U.S. fintech, through Curotec*<br>
 Clair gives employees access to the wages they have already earned before payday. I work full stack on the internal tool its teams use to monitor every area of the business, from employers and user accounts to repayments and fraud.
 
 - **Visibility:** I bring data from several backend services into one place, such as identity verification metrics by employer and bank-linking attempts by user, so teams don't have to piece it together.
